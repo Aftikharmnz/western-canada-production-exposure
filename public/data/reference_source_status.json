@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-11-22T08:40:58+00:00",
+  "checked_at": "2026-11-28T19:36:06+00:00",
   "status": "review_required",
   "checks": [
     {
@@ -129,8 +129,14 @@
       "facts_last_verified": null,
       "facts_automatically_updated": false,
       "available": true,
-      "fingerprint": "f5eac9a5af028290be280f2c5990b5518a95659ff3fc6279d6fb1cdef3ee914e",
+      "fingerprint": "a974821578aaf06075db4c9210610f1429d98cab435e1dd03b751bc177d142dc",
       "recent_filings": [
+        {
+          "form": "8-K",
+          "accessionNumber": "0001096906-26-001880",
+          "filingDate": "2026-11-23",
+          "primaryDocument": "skyq-20261123_8k.htm"
+        },
         {
           "form": "10-Q",
           "accessionNumber": "0001628280-26-073981",
@@ -304,12 +310,6 @@
           "accessionNumber": "0001096906-25-001340",
           "filingDate": "2025-08-14",
           "primaryDocument": "skyq-20250630_10q.htm"
-        },
-        {
-          "form": "8-K",
-          "accessionNumber": "0001096906-25-001254",
-          "filingDate": "2025-08-08",
-          "primaryDocument": "skyq-20250808_8k.htm"
         }
       ],
       "comparison_basis": "observed_source",
@@ -489,13 +489,12 @@
       "url": "https://www.imperialoil.ca/-/media/imperial/files/2025-sec/2025-sec-form-10k-filing.pdf",
       "facts_last_verified": "2026-09-10",
       "facts_automatically_updated": false,
-      "available": true,
-      "fingerprint": "28f96bc768c6c8060d3f21b3cc3ea1cce8e607ea6a872b72758ba2ccfbe9a615",
-      "comparison_basis": "observed_source",
+      "available": false,
+      "status": "unavailable",
+      "review_required": true,
+      "error": "HTTP Error 403: Forbidden",
       "observation_baseline": "28f96bc768c6c8060d3f21b3cc3ea1cce8e607ea6a872b72758ba2ccfbe9a615",
-      "review_required": false,
-      "status": "unchanged",
-      "reason": "Availability/change monitoring only; source facts are not automatically re-verified."
+      "fingerprint": "28f96bc768c6c8060d3f21b3cc3ea1cce8e607ea6a872b72758ba2ccfbe9a615"
     },
     {
       "id": "refinery:5de8bab8a727",
@@ -505,7 +504,7 @@
       "facts_last_verified": "2026-09-10",
       "facts_automatically_updated": false,
       "available": true,
-      "fingerprint": "086fe553df9900ae1da1fc22097c25c7e6ea5f5e06337ea6cb467efac0a30658",
+      "fingerprint": "a1402c81b2596ac6b4ffe8781dd878c1de44d7bde8fa891c35e0b33dae2a5bba",
       "comparison_basis": "observed_source",
       "observation_baseline": "b3ed433e53de74a8325c92832e6d3b2e5e79cae03d8b2d6bb7fb35ed7fb7ff84",
       "review_required": true,
@@ -549,19 +548,18 @@
       "url": "https://www.sec.gov/Archives/edgar/data/1812447/000109690626001217/skyq-20260630_10q.htm",
       "facts_last_verified": "2026-09-10",
       "facts_automatically_updated": false,
-      "available": true,
-      "fingerprint": "1d20a9936237e397a9dc407d904760fd91a4ad8c79d1cfc219d893224219a05f",
-      "comparison_basis": "observed_source",
+      "available": false,
+      "status": "unavailable",
+      "review_required": true,
+      "error": "HTTP Error 403: Forbidden",
       "observation_baseline": "1d20a9936237e397a9dc407d904760fd91a4ad8c79d1cfc219d893224219a05f",
-      "review_required": false,
-      "status": "unchanged",
-      "reason": "Availability/change monitoring only; source facts are not automatically re-verified."
+      "fingerprint": "1d20a9936237e397a9dc407d904760fd91a4ad8c79d1cfc219d893224219a05f"
     },
     {
       "id": "eia_refinery_capacity",
       "name": "EIA annual refinery crude capacity",
       "url": "https://www.eia.gov/petroleum/refinerycapacity/index.php",
-      "checked_at": "2026-11-22T08:40:58+00:00",
+      "checked_at": "2026-11-28T19:36:06+00:00",
       "available": true,
       "status": "unchanged",
       "review_required": false,
@@ -594,11 +592,13 @@
     "Operator webpages and tariff publication indexes are checked for availability and change, not automatically interpreted as verified capacity, operating status or effective toll changes.",
     "An unchanged old PDF does not establish that it is still the current filing; publication indexes and scheduled effective-date warnings are checked separately."
   ],
-  "review_required_count": 9,
-  "failure_count": 3,
+  "review_required_count": 11,
+  "failure_count": 5,
   "failures": [
     "transmountain_tariff_index",
     "refinery:81935ea46b38",
-    "refinery:4ff5cb7370f7"
+    "refinery:4ff5cb7370f7",
+    "refinery:cfb4b4b32597",
+    "refinery:93bba180e46a"
   ]
 }
