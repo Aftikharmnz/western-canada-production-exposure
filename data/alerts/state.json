@@ -33,7 +33,7 @@
   "MacKay River SAGD": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 1
+   "runs_above": 0
   },
   "Long Lake SAGD": {
    "status": "normal",
@@ -93,8 +93,8 @@
  },
  "fires": {},
  "fires_baselined": true,
- "last_check": "2026-12-02 12:18 UTC",
- "power_observation": "2026-12-02T12:18:00+00:00",
+ "last_check": "2026-12-02 14:13 UTC",
+ "power_observation": "2026-12-02T14:13:00+00:00",
  "fire_sources_baselined": [
   "AB",
   "BC"
