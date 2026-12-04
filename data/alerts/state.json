@@ -3,17 +3,17 @@
   "Suncor Base Plant": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Syncrude Mildred Lake": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Firebag SAGD": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Cold Lake (Imperial)": {
    "status": "normal",
@@ -23,7 +23,7 @@
   "Shell Scotford complex": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "CNRL Horizon": {
    "status": "normal",
@@ -33,37 +33,37 @@
   "MacKay River SAGD": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 10
+   "runs_above": 11
   },
   "Long Lake SAGD": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 3
+   "runs_above": 4
   },
   "Fort Hills Mine": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Muskeg River Mine": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Christina Lake SAGD (MEG)": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Primrose / Wolf Lake": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Christina Lake SAGD (Cenovus)": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 12
+   "runs_above": 13
   },
   "Foster Creek SAGD": {
    "status": "normal",
@@ -73,7 +73,7 @@
   "Kearl Mine": {
    "status": "normal",
    "runs_below": 0,
-   "runs_above": 7
+   "runs_above": 8
   },
   "Long Lake Upgrader": {
    "status": "normal",
@@ -93,8 +93,8 @@
  },
  "fires": {},
  "fires_baselined": true,
- "last_check": "2026-12-04 20:09 UTC",
- "power_observation": "2026-12-04T20:09:00+00:00",
+ "last_check": "2026-12-04 20:35 UTC",
+ "power_observation": "2026-12-04T20:35:00+00:00",
  "fire_sources_baselined": [
   "AB",
   "BC"
