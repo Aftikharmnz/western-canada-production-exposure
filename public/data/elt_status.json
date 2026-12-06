@@ -23,17 +23,18 @@
     "last_attempt_at": "2026-11-28T19:20:40+00:00"
   },
   "infrastructure": {
-    "checked_at": "2026-11-29T08:38:55+00:00",
-    "raw_archive_url": "https://github.com/Aftikharmnz/western-canada-production-exposure/releases/tag/elt-raw-46243485108-1",
-    "last_data_update": "2026-11-29T08:38:55+00:00",
+    "checked_at": "2026-12-06T08:39:43+00:00",
+    "raw_archive_url": "https://github.com/Aftikharmnz/western-canada-production-exposure/releases/tag/elt-raw-47628858190-1",
+    "last_data_update": "2026-12-06T08:39:43+00:00",
     "status": "degraded",
-    "run_url": "https://github.com/Aftikharmnz/western-canada-production-exposure/actions/runs/46243485108",
+    "run_url": "https://github.com/Aftikharmnz/western-canada-production-exposure/actions/runs/47628858190",
     "warnings": [
+      "railways.geojson: upstream refresh unavailable; validated existing layer retained.",
       "11 reference sources need review; reviewed facts retain their original verification dates."
     ],
     "latest_actual_date": "2026-10-31",
     "default_date": "2026-08-31",
     "execution_mode": "online",
-    "last_attempt_at": "2026-11-29T08:38:55+00:00"
+    "last_attempt_at": "2026-12-06T08:39:43+00:00"
   }
 }

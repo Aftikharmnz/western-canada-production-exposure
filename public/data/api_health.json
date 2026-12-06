@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-29T08:40:34.699905+00:00",
+  "checked_at": "2026-12-06T08:41:29.607124+00:00",
   "scope": "Browser runtime APIs and basemaps. ETL and infrastructure services are documented in the production/infrastructure audits.",
   "checks": [
     {
@@ -8,7 +8,7 @@
       "http_status": 200,
       "content_type": "application/json;charset=UTF-8",
       "cors": "*",
-      "feature_count": 177,
+      "feature_count": 541,
       "sample_fields": [
         "age",
         "agency",
@@ -54,7 +54,7 @@
       "http_status": 200,
       "content_type": "application/json; charset=utf-8",
       "cors": "*",
-      "feature_count": 11,
+      "feature_count": 9,
       "sample_fields": [
         "CURRENT_SIZE",
         "FIRE_NUMBER",
@@ -75,8 +75,24 @@
       "http_status": 200,
       "content_type": "application/json; charset=utf-8",
       "cors": "*",
-      "feature_count": 0,
-      "sample_fields": [],
+      "feature_count": 1,
+      "sample_fields": [
+        "AREA_ESTIMATE",
+        "ASSESSMENT_ASSISTANCE_DATE",
+        "CO_FLAG",
+        "FIRE_NUMBER",
+        "FIRE_STATUS",
+        "FIRE_STATUS_DATE",
+        "FIRE_TYPE",
+        "FIRE_YEAR",
+        "GENERAL_CAUSE",
+        "LABEL",
+        "LATITUDE",
+        "LONGITUDE",
+        "RESPONSE_TYPE",
+        "RESP_AREA",
+        "SIZE_CLASS"
+      ],
       "status": "ok"
     },
     {
@@ -117,11 +133,11 @@
     },
     {
       "name": "ECCC_WindDir",
-      "url": "https://api.weather.gc.ca/collections/prognos-rdps-realtime/items?f=json&bbox=-114%2C55%2C-110%2C59&variable=WindDir&datetime=2026-11-29T07%3A40%3A33.835145%2B00%3A00%2F2026-11-29T11%3A40%3A33.835145%2B00%3A00&limit=700",
+      "url": "https://api.weather.gc.ca/collections/prognos-rdps-realtime/items?f=json&bbox=-114%2C55%2C-110%2C59&variable=WindDir&datetime=2026-12-06T07%3A41%3A28.281407%2B00%3A00%2F2026-12-06T11%3A41%3A28.281407%2B00%3A00&limit=700",
       "http_status": 200,
       "content_type": "application/json",
       "cors": "*",
-      "feature_count": 363,
+      "feature_count": 364,
       "sample_fields": [
         "ade_id",
         "forecast_datetime",
@@ -147,11 +163,11 @@
     },
     {
       "name": "ECCC_WindSpeed",
-      "url": "https://api.weather.gc.ca/collections/prognos-rdps-realtime/items?f=json&bbox=-114%2C55%2C-110%2C59&variable=WindSpeed&datetime=2026-11-29T07%3A40%3A33.835145%2B00%3A00%2F2026-11-29T11%3A40%3A33.835145%2B00%3A00&limit=700",
+      "url": "https://api.weather.gc.ca/collections/prognos-rdps-realtime/items?f=json&bbox=-114%2C55%2C-110%2C59&variable=WindSpeed&datetime=2026-12-06T07%3A41%3A28.281407%2B00%3A00%2F2026-12-06T11%3A41%3A28.281407%2B00%3A00&limit=700",
       "http_status": 200,
       "content_type": "application/json",
       "cors": "*",
-      "feature_count": 612,
+      "feature_count": 616,
       "sample_fields": [
         "ade_id",
         "forecast_datetime",
