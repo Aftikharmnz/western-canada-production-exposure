@@ -10,6 +10,16 @@ import check_alerts as alerts
 
 
 class PublicSourceTests(unittest.TestCase):
+    def test_resend_forbidden_keeps_recipient_private(self):
+        body = io.BytesIO(b'{"message":"Only send testing emails to private@example.org"}')
+        error = alerts.urllib.error.HTTPError("https://api.resend.com/emails", 403, "Forbidden", {}, body)
+        with patch.dict(alerts.os.environ, {"RESEND_API_KEY": "dummy", "ALERT_EMAILS": "private@example.org"}), \
+                patch.object(alerts.urllib.request, "urlopen", side_effect=error) as send:
+            with self.assertRaisesRegex(RuntimeError, "testing sender") as raised:
+                alerts.send_email([{"title": "Test", "detail": "Offline"}], {})
+            self.assertNotIn("private@example.org", str(raised.exception))
+            self.assertIn("western-canada", send.call_args.args[0].get_header("User-agent"))
+
     def setUp(self):
         retry_sleep = patch.object(power.time, 'sleep')
         retry_sleep.start()

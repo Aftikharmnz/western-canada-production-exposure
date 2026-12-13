@@ -28,6 +28,7 @@ import html
 import os
 import smtplib
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
@@ -334,10 +335,30 @@ def send_email(alerts, cfg) -> str:
         }).encode("utf-8")
         req = urllib.request.Request(
             "https://api.resend.com/emails", data=payload, method="POST",
-            headers={"Authorization": f"Bearer {resend_key}", "Content-Type": "application/json"},
+            headers={"Authorization": f"Bearer {resend_key}", "Content-Type": "application/json",
+                     "User-Agent": "western-canada-production-exposure/alerts"},
         )
-        with urllib.request.urlopen(req, timeout=60) as response:
-            return f"sent via Resend to {len(recipients)} recipient(s): {response.status}"
+        try:
+            with urllib.request.urlopen(req, timeout=60) as response:
+                return f"sent via Resend to {len(recipients)} recipient(s): {response.status}"
+        except urllib.error.HTTPError as exc:
+            if exc.code != 403:
+                raise
+            # Provider messages can contain recipient addresses. Log only known reasons.
+            body = exc.read(8192).lower()
+            reason = "check API key permissions and verified sender"
+            for marker, description in (
+                (b"testing emails", "testing sender restricted to account owner"),
+                (b"not verified", "sender domain unverified"),
+                (b"restricted_api_key", "inactive API key"),
+                (b"suspended_api_key", "suspended API key"),
+                (b"invalid_permission", "missing API key permissions"),
+                (b"cloudflare", "request blocked by Cloudflare"),
+            ):
+                if marker in body:
+                    reason = description
+                    break
+            raise RuntimeError(f"Resend HTTP 403: {reason}") from None
 
     host = os.environ.get("SMTP_HOST", "").strip()
     if host:
