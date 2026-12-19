@@ -93,8 +93,8 @@
  },
  "fires": {},
  "fires_baselined": true,
- "last_check": "2026-12-19 02:10 UTC",
- "power_observation": "2026-12-19T02:09:00+00:00",
+ "last_check": "2026-12-19 04:09 UTC",
+ "power_observation": "2026-12-19T04:08:00+00:00",
  "fire_sources_baselined": [
   "AB",
   "BC"
